@@ -1,0 +1,80 @@
+Welcome to the shiok-jobs-job-ms wiki!
+Here is the API design for Job Seeker Get Profile:
+
+{
+  "name": "Andrew Tan",
+  "jobTitle": "Assistant Engineer",
+  "image": "url",
+  "about": "Job seeker with 10 years experience in programming",
+  "WorkingExperience": [
+    {
+      "company": "sptel",
+      "yearStart": "2012",
+      "yearEnd": "2015",
+      "jobTitle": "Engineer",
+      "experience": "Performed engineering duties in multiple projects"
+    },
+    {
+      "company": "sptel",
+      "yearStart": "2012",
+      "yearEnd": "2015",
+      "jobTitle": "Engineer",
+      "experience": "Performed engineering duties in multiple projects"
+    },
+    {
+      "company": "sptel",
+      "yearStart": "2012",
+      "yearEnd": "2015",
+      "jobTitle": "Engineer",
+      "experience": "Performed engineering duties in multiple projects"
+    }
+  ],
+  "EducationalExperience": [
+    {
+      "school": "hwa chong institution",
+      "year": "2000-2008",
+      "description": "integrated programme"
+    },
+    {
+      "school": "hwa chong institution",
+      "year": "2000-2008",
+      "description": "integrated programme"
+    },
+    {
+      "school": "hwa chong institution",
+      "year": "2000-2008",
+      "description": "integrated programme"
+    }
+  ]
+}
+
+Here is the API design for Job Seeker Get Jobs:
+
+{
+  "index": 1,
+  "pageSize": 5,
+  "totalRecords":100,
+  "Data": [
+    {
+      "company": "Sptel",
+      "title": "Application Designer Lead",
+      "jobScope": "Agile project team scrum lead".
+      "salaryRangeStart": "10000",
+      "salaryRangeEnd": "11000"
+    },
+    {
+      "company": "Sptel",
+      "title": "Application Designer Lead",
+      "jobScope": "Agile project team scrum lead".
+      "salaryRangeStart": "10000",
+      "salaryRangeEnd": "11000"
+    },
+    {
+      "company": "Sptel",
+      "title": "Application Designer Lead",
+      "jobScope": "Agile project team scrum lead".
+      "salaryRangeStart": "10000",
+      "salaryRangeEnd": "11000"
+    }
+  ]
+}
