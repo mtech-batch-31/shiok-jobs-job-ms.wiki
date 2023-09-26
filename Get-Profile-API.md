@@ -16,16 +16,11 @@ Requires JWT
 | name | string | Desired name of the board being created. | Required |
 
 ### _Example Request_
-    let formData = new FormData();
-	formData.append(board["user_id"], 1);
-	formData.append(board["name"], "My Board");
-
-    fetch(`http://localhost:3000/boards`, {
-        credentials: 'include',
-        method: 'post',
-        body: formData
-    }).then(response => response.json())
-      .then(json => ...);
+```
+{
+  "email": "test@test.com"
+}
+```
 
 ### Response Parameters
 | Parameter |   Type  | Description |
@@ -35,49 +30,51 @@ Requires JWT
 | name | string | Name of the created board. |
 
 ### _Example Response_
-	`{`
-  `"name": "Andrew Tan",`
-  `"jobTitle": "Assistant Engineer",`
-  `"image": "url",`
-  `"about": "Job seeker with 10 years experience in programming",`
-  `"WorkingExperience": [`
-    `{`
-      `"company": "sptel",`
-      `"yearStart": "2012",`
-      `"yearEnd": "2015",`
-      `"jobTitle": "Engineer",`
-      `"experience": "Performed engineering duties in multiple projects"`
-    `},`
-    `{`
-      `"company": "sptel",`
-      `"yearStart": "2012",`
-      `"yearEnd": "2015",`
-      `"jobTitle": "Engineer",`
-      `"experience": "Performed engineering duties in multiple projects"`
-    `},`
-    `{`
-      `"company": "sptel",`
-      `"yearStart": "2012",`
-      `"yearEnd": "2015",`
-      `"jobTitle": "Engineer",`
-      `"experience": "Performed engineering duties in multiple projects"`
-    `}`
-  `],`
-  `"EducationalExperience": [`
-    `{`
-      `"school": "hwa chong institution",`
-      `"year": "2000-2008",`
-      `"description": "integrated programme"`
-    `},`
-    `{`
-      `"school": "hwa chong institution",`
-      `"year": "2000-2008",`
-      `"description": "integrated programme"`
-    `},`
-    `{`
-      `"school": "hwa chong institution",`
-      `"year": "2000-2008",`
-      `"description": "integrated programme"`
-    `}`
-  `]`
-`}`
+```
+{
+  "name": "Andrew Tan",
+  "jobTitle": "Assistant Engineer",
+  "image": "url",
+  "about": "Job seeker with 10 years experience in programming",
+  "WorkingExperience": [
+    {
+      "company": "sptel",
+      "yearStart": "2012",
+      "yearEnd": "2015",
+      "jobTitle": "Engineer",
+      "experience": "Performed engineering duties in multiple projects"
+    },
+    {
+      "company": "sptel",
+      "yearStart": "2012",
+      "yearEnd": "2015",
+      "jobTitle": "Engineer",
+      "experience": "Performed engineering duties in multiple projects"
+    },
+    {
+      "company": "sptel",
+      "yearStart": "2012",
+      "yearEnd": "2015",
+      "jobTitle": "Engineer",
+      "experience": "Performed engineering duties in multiple projects"
+    }
+  ],
+  "EducationalExperience": [
+    {
+      "school": "hwa chong institution",
+      "year": "2000-2008",
+      "description": "integrated programme"
+    },
+    {
+      "school": "hwa chong institution",
+      "year": "2000-2008",
+      "description": "integrated programme"
+    },
+    {
+      "school": "hwa chong institution",
+      "year": "2000-2008",
+      "description": "integrated programme"
+    }
+  ]
+}
+```
