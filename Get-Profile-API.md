@@ -28,13 +28,13 @@ Requires JWT
 | jobTitle | string | Job title of the user if he is a job seeker, else N/A |
 | image | string | URL of the user's profile picture |
 | about | string | Brief description of the user's profile |
-| WorkingExperience | array | See below |
+| workingExperience | array | See below |
 | company | string | Company name |
 | yearStart | string | Start year at the company |
 | yearEnd | string | Year of leaving the company |
 | jobTitle | string | Highest job title at the company |
 | experience | string | Brief description of the user's experience with the company |
-| EducationalExperience | array | See below |
+| educationalExperience | array | See below |
 | school | string | Name of the educational institution |
 | year | string | Start year at the educational institution |
 | description | string | Brief description of the user's experience at the educational institution |
@@ -46,7 +46,7 @@ Requires JWT
   "jobTitle": "Assistant Engineer",
   "image": "url",
   "about": "Job seeker with 10 years experience in programming",
-  "WorkingExperience": [
+  "workingExperience": [
     {
       "company": "sptel",
       "yearStart": "2012",
@@ -69,7 +69,7 @@ Requires JWT
       "experience": "Performed engineering duties in multiple projects"
     }
   ],
-  "EducationalExperience": [
+  "educationalExperience": [
     {
       "school": "hwa chong institution",
       "year": "2000-2008",
