@@ -12,8 +12,7 @@ Requires JWT
 ### Request JSON
 | Parameter |   Type  | Description | Requirement Type |
 | --- | --- | --- | --- |
-| user_id | integer | ID of the user creating the board. | Required |
-| name | string | Desired name of the board being created. | Required |
+| email | string | login email of the user accessing the profile page. | Required |
 
 ### _Example Request_
 ```
@@ -25,9 +24,20 @@ Requires JWT
 ### Response Parameters
 | Parameter |   Type  | Description |
 | --- | --- | --- |
-| board_id | integer | ID of the created board. |
-| user_id | integer | User ID of the created board. |
-| name | string | Name of the created board. |
+| name | string | Name of the user accessing the profile page. |
+| jobTitle | string | Job title of the user if he is a job seeker, else N/A |
+| image | string | URL of the user's profile picture |
+| about | string | Brief description of the user's profile |
+| WorkingExperience | array | See below |
+| company | string | Company name |
+| yearStart | string | Start year at the company |
+| yearEnd | string | Year of leaving the company |
+| jobTitle | string | Highest job title at the company |
+| experience | string | Brief description of the user's experience with the company |
+| EducationalExperience | array | See below |
+| school | string | Name of the educational institution |
+| year | string | Start year at the educational institution |
+| description | string | Brief description of the user's experience at the educational institution |
 
 ### _Example Response_
 ```
